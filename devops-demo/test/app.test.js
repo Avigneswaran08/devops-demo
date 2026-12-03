@@ -24,6 +24,6 @@ test('GET / renvoie un message et une version', async () => {
   const res = await fetch(`${baseUrl}/`);
   const body = await res.json();
   assert.strictEqual(res.status, 200);
-  assert.strictEqual(body.message, 'Bonjour depuis Azure !');
+  assert.strictEqual(body.message, 'Bienvenue sur la version 2 !');
   assert.ok(body.version);
 });
